@@ -1,16 +1,5 @@
 # SE2-Group7-Participium
 
-## Students:
-
-- s338059 BETTELLI ALEX
-- s339054 GENNARO AURORA
-- s342730 FUSILLI DAMIANO
-- s343608 MARTINI CLAUDIO
-- s337235 SCAPELLATO SAMUELE
-- S343873 ZUHAL DIDEM AYTAC
-
----
-
 ## Database Tables
 
 ### Table `user_type`
