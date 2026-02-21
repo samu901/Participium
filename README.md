@@ -1,4 +1,4 @@
-# SE2-Group7-Participium
+# Participium
 
 ## Database Tables
 
